@@ -1,7 +1,7 @@
 
 {
-  "versionName": "1.0.1",
-  "versionCode": 2,
+  "versionName": "1.0.1-1",
+  "versionCode": 3,
   "apkUrl": "https://github.com/D0uliUr0czy/auto-service-manager-releases/releases/latest/download/AutoServiceManager.apk",
   "sha256": "5AE2A494C07F92B011355EA4382FCFF9B1B95DE90B52816C8A6883FF6BDD921B",
   "releaseNotes": "Test de mise à jour : version 1.0.1. Vérification du téléchargement et du SHA-256.",
