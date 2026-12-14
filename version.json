@@ -1,9 +1,9 @@
 
 {
-  "versionName": "1.0.1-1",
+  "versionName": "1.0.2",
   "versionCode": 3,
   "apkUrl": "https://github.com/D0uliUr0czy/auto-service-manager-releases/releases/latest/download/AutoServiceManager.apk",
-  "sha256": "5AE2A494C07F92B011355EA4382FCFF9B1B95DE90B52816C8A6883FF6BDD921B",
-  "releaseNotes": "Test de mise à jour : version 1.0.1. Vérification du téléchargement et du SHA-256.",
+  "sha256": "7EF77E4E5A8BD56609D3899491F1A5690EA10CBBD1F52F21840B78546C48BC10",
+  "releaseNotes": "Amélioration de l'interface et du design. Réorganisation de la navigation en 5 onglets. Navigation entre les onglets par glissement du doigt sans lever l'écran. Corrections et optimisations générales.",
   "mandatory": false
 }
