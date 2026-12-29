@@ -6,25 +6,21 @@ Official repository for downloading AUTO SERVICE MANAGER Android releases and re
 
 ## Latest published version
 
-- **Version:** 1.1.0
-- **Version code:** 4
-- **Release:** [AUTO SERVICE MANAGER v1.1.0](https://github.com/D0uliUr0czy/auto-service-manager-releases/releases/tag/v1.1.0)
+- **Version:** 1.1.1
+- **Version code:** 5
+- **Release:** [AUTO SERVICE MANAGER v1.1.1](https://github.com/D0uliUr0czy/auto-service-manager-releases/releases/tag/v1.1.1)
 - **APK:** [Download AutoServiceManager.apk](https://github.com/D0uliUr0czy/auto-service-manager-releases/releases/latest/download/AutoServiceManager.apk)
 - **Update information:** [version.json](https://github.com/D0uliUr0czy/auto-service-manager-releases/blob/main/version.json)
 
-## Next version in preparation: 1.1.1
-
-Version **1.1.1** is being prepared (version code **5**). It is not published yet. The update metadata and download link will be switched to 1.1.1 only after the matching signed APK has been built, verified and attached to its GitHub Release.
-
-### Planned improvements
+## What's new in 1.1.1
 
 - Edit a vehicle's registration number while retaining its previous registration.
 - Display the previous registration or identify the vehicle as **1ère main** when there is no previous registration.
 - Automatically identify a temporary registration when it matches the final 6 or 8 characters of the VIN.
 - Add confirmation dialogs before deleting supported records.
-- Improve maintenance printing callback handling.
-- Restore icons for the main shortcuts in the Plus menu.
-- Update the developer contact information.
+- Fix maintenance record printing.
+- Improve shortcuts in the Plus menu.
+- Update developer contact information.
 - General interface and reliability improvements.
 
 ## Main features
@@ -60,6 +56,7 @@ The metadata contains the current version name and code, APK download URL, SHA-2
 
 - [v1.0.2](https://github.com/D0uliUr0czy/auto-service-manager-releases/releases/tag/v1.0.2)
 - [v1.1.0](https://github.com/D0uliUr0czy/auto-service-manager-releases/releases/tag/v1.1.0)
+- [v1.1.1](https://github.com/D0uliUr0czy/auto-service-manager-releases/releases/tag/v1.1.1)
 
 ## Important
 
