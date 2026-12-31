@@ -1,8 +1,8 @@
 {
-  "versionName": "1.1.1",
-  "versionCode": 5,
+  "versionName": "1.2.0",
+  "versionCode": 6,
   "apkUrl": "https://github.com/D0uliUr0czy/auto-service-manager-releases/releases/latest/download/AutoServiceManager.apk",
-  "sha256": "9469DFFD96CFD4D8988B8D8EB47F655329A5F7C6911D75838EF0626F7271BF50",
-  "releaseNotes": "Nouveautés : modification de l'immatriculation avec conservation de l'ancienne, identification des véhicules 1ère main, détection des plaques temporaires par les 6 ou 8 derniers caractères du VIN, confirmations avant suppression, correction de l'impression des fiches d'entretien et améliorations générales.",
+  "sha256": "0FDA9C3C04547814FE81345FFFE37F32DE9FC3064766B5AE570712EAE522E204",
+  "releaseNotes": "Nouveautés : modes Clair, Sombre et Automatique ; sauvegarde et restauration des données ; tableau de bord avec statistiques et graphiques ; calcul du coût d'entretien par kilomètre. Nouvelle icône et nouvel écran de démarrage. Améliorations de l'interface, de la fiabilité et de la gestion des véhicules.",
   "mandatory": false
 }
