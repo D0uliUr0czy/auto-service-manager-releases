@@ -6,22 +6,31 @@ Official repository for downloading AUTO SERVICE MANAGER Android releases and re
 
 ## Latest published version
 
-- **Version:** 1.1.1
-- **Version code:** 5
-- **Release:** [AUTO SERVICE MANAGER v1.1.1](https://github.com/D0uliUr0czy/auto-service-manager-releases/releases/tag/v1.1.1)
+- **Version:** 1.2.0
+- **Version code:** 6
+- **Release:** [AUTO SERVICE MANAGER v1.2.0](https://github.com/D0uliUr0czy/auto-service-manager-releases/releases/tag/v1.2.0)
 - **APK:** [Download AutoServiceManager.apk](https://github.com/D0uliUr0czy/auto-service-manager-releases/releases/latest/download/AutoServiceManager.apk)
 - **Update information:** [version.json](https://github.com/D0uliUr0czy/auto-service-manager-releases/blob/main/version.json)
 
-## What's new in 1.1.1
+## What's new in 1.2.0
 
-- Edit a vehicle's registration number while retaining its previous registration.
-- Display the previous registration or identify the vehicle as **1ère main** when there is no previous registration.
-- Automatically identify a temporary registration when it matches the final 6 or 8 characters of the VIN.
-- Add confirmation dialogs before deleting supported records.
-- Fix maintenance record printing.
-- Improve shortcuts in the Plus menu.
-- Update developer contact information.
-- General interface and reliability improvements.
+### New features
+- Add **Light, Dark and Automatic** display modes.
+- Add data **backup and restore**.
+- Add a dashboard with **statistics and charts**.
+- Calculate **maintenance cost per kilometre**.
+
+### Interface and user experience
+- Introduce the new official application icon.
+- Add a new splash screen.
+- Improve interface layout and responsiveness.
+- Include general user experience improvements.
+
+### Technical improvements
+- Improve backup and restore reliability.
+- Improve expense and statistics calculations.
+- Improve APK generation and naming.
+- Display the updated application version in Settings.
 
 ## Main features
 
@@ -29,7 +38,9 @@ Official repository for downloading AUTO SERVICE MANAGER Android releases and re
 - Record maintenance, repairs, expenses and replaced parts.
 - Keep insurance and technical inspection records and reminders.
 - Manage vehicle accessories.
-- View maintenance history and dashboard information.
+- View maintenance history, statistics and dashboard information.
+- Calculate maintenance cost per kilometre.
+- Back up and restore application data.
 - Import and export vehicle data.
 - Print maintenance records.
 - Interface available in French, English and Arabic.
@@ -57,6 +68,7 @@ The metadata contains the current version name and code, APK download URL, SHA-2
 - [v1.0.2](https://github.com/D0uliUr0czy/auto-service-manager-releases/releases/tag/v1.0.2)
 - [v1.1.0](https://github.com/D0uliUr0czy/auto-service-manager-releases/releases/tag/v1.1.0)
 - [v1.1.1](https://github.com/D0uliUr0czy/auto-service-manager-releases/releases/tag/v1.1.1)
+- [v1.2.0](https://github.com/D0uliUr0czy/auto-service-manager-releases/releases/tag/v1.2.0)
 
 ## Important
 
